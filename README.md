@@ -54,3 +54,8 @@ Zero-bloat, sub-100ms REST APIs & Model Context Protocol (MCP) endpoints running
 - **Weather, Jobs, Holidays, Geo & FDA MCP Server**: [Kai6Iu/weather-jobs-holidays-geo-mcp](https://github.com/Kai6Iu/weather-jobs-holidays-geo-mcp)
 - **OpenAPI 3.1 Specs + Postman & Insomnia Collections**: [Kai6Iu/kai6iu-openapi-postman-collection](https://github.com/Kai6Iu/kai6iu-openapi-postman-collection)
 - **OpenAI / Anthropic / Vercel AI / LangChain Tool Kits**: [Kai6Iu/ai-agent-tool-kits](https://github.com/Kai6Iu/ai-agent-tool-kits)
+- **Dify.ai & ChatGPT Custom GPT Actions OpenAPI 3.1 Packs (EN/日本語)**: [Kai6Iu/dify-custom-gpt-openapi-tools](https://github.com/Kai6Iu/dify-custom-gpt-openapi-tools)
+- **Cross-Border HS Tariff, VAT & 21-Vendor AI Status MCP**: [Kai6Iu/cross-border-tariff-status-mcp](https://github.com/Kai6Iu/cross-border-tariff-status-mcp)
+- **URL-to-Markdown RAG, Tech Stack & SEO AI-Bot MCP**: [Kai6Iu/url-to-markdown-rag-mcp](https://github.com/Kai6Iu/url-to-markdown-rag-mcp)
+- **Email MX/DMARC, Domain RDAP, IP ASN, OSV CVE & PII MCP**: [Kai6Iu/email-domain-cve-security-mcp](https://github.com/Kai6Iu/email-domain-cve-security-mcp)
+- **RSS/Podcast, Academic DOI, Book ISBN & OpenFDA Recalls MCP**: [Kai6Iu/rss-podcast-books-scholar-mcp](https://github.com/Kai6Iu/rss-podcast-books-scholar-mcp)
