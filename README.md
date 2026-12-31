@@ -4,6 +4,9 @@ Zero-bloat, sub-100ms REST APIs & Model Context Protocol (MCP) endpoints running
 
 ### Live Hubs & Free Interactive Tools
 - **Official Developer Hub (GitHub Pages)**: https://kai6iu.github.io/
+- **Official MCP Registry (Live `active` under `io.github.Kai6Iu/*`)**: https://registry.modelcontextprotocol.io/v0/servers?search=Kai6Iu
+- **10 Full Interactive Utility Web Apps (CSV/Markdown Export)**: https://kai6iu-pro-apps.pages.dev/
+- **12 Native Japanese Developer & AI Tools (日本語ツール)**: https://kai6iu-jp-tools.pages.dev/
 - **20 Free Zero-Signup Live Web Tools**: https://kai6iu-dev-tools.pages.dev/
 - **3 Live Remote MCP Servers & API Directory**: https://kai6iu-api-directory.pages.dev/
 - **Multilingual API Comparison Guides (EN / JP / DE / ES / FR / KO / PT / ZH-TW)**: https://kai6iu-api-guides.pages.dev/
