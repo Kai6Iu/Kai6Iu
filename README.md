@@ -7,6 +7,9 @@ Zero-bloat, sub-100ms REST APIs & Model Context Protocol (MCP) endpoints running
 - **20 Free Zero-Signup Live Web Tools**: https://kai6iu-dev-tools.pages.dev/
 - **3 Live Remote MCP Servers & API Directory**: https://kai6iu-api-directory.pages.dev/
 - **Multilingual API Comparison Guides (EN / JP / DE / ES / FR / KO / PT / ZH-TW)**: https://kai6iu-api-guides.pages.dev/
+- **48 Live AI Vendor Status, Holidays, VAT & HS Tariff Checkers**: https://kai6iu-api-status-hub.pages.dev/
+- **67 Live US Stock SEC EDGAR, Crypto Arb, ECB FX, CVE & Weather Pages**: https://kai6iu-finance-data-hub.pages.dev/
+- **Global Multilingual Guides (FR / KO / PT / ZH-TW / EN)**: https://kai6iu-global-guides.pages.dev/
 - **5 Public Apify Store Actors**: https://apify.com/lucid_ebbtide
 
 ---
